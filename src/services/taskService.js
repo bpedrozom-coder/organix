@@ -1,6 +1,6 @@
 
 export const obtenerTareas = async () => {
-  const respuesta = await fetch("/tasks.json");
+ const respuesta = await fetch("/tasks-prueba.json");
 
   if (!respuesta.ok) {
     throw new Error("No se pudieron cargar las tareas");
