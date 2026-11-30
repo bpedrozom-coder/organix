@@ -9,7 +9,6 @@ function TaskList({
   eliminarTarea,
   editarTarea
 }) {
-  console.log("EDITAR TAREA RECIBIDA:", editarTarea);
 
   if (cargando) {
     return <p className="message">Cargando tareas...</p>;

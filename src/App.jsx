@@ -33,7 +33,8 @@ function App() {
         }
 
         setError(null);
-      } catch (error) {
+      } catch (err) {
+        console.error("Error al cargar las tareas:", err);
         setError("No fue posible cargar las tareas.");
       } finally {
         setCargando(false);
@@ -137,7 +138,7 @@ function App() {
         <TaskStats tareas={tareas} />
 
         <TaskNotifications tareas={tareas} />
-        
+
         <TaskForm agregarTarea={agregarTarea} />
 
         <TaskFilters
